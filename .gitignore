@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python cache / artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+refrag_toy/.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local outputs and generated figures
+refrag_toy/outputs/
+*.png
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+[project]
+name = "refrag-toy"
+version = "0.1.0"
+description = "Toy implementation of REFRAG (Rethinking RAG-based Decoding)"
+readme = "EXECUTION_GUIDE.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "matplotlib>=3.8",
+  "jupyter>=1.1.1",
+  "ipykernel>=6.30.1",
+]
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
